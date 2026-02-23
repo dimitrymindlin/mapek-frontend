@@ -77,14 +77,12 @@ mapek-frontend/
 - `npm run check` currently reports TypeScript and accessibility errors across the questionnaire and chat components. These diagnostics were present in the study build and can be ignored when reproducing the experiment; no runtime issues were observed.
 - The stylesheet uses PostCSS nesting (`@apply` inside nested selectors). Vite will log warnings during `npm run dev`/`npm run build`; they do not block the Docker or local workflow used in the paper.
 
-## Citation
 ```
 @inproceedings{Mindlin2025MAPEK,
-  author    = {Dimitry Mindlin and co-authors},
-  title     = {Towards Co-Constructed Explanations: A Multi-Agent Reasoning-Based Conversational System for Adaptive Explanations},
-  booktitle = {Proceedings of the ACM Conference on Human-Agent Interaction (HAI)},
+  author    = {Mindlin, Dimitry, Meisam Booshehri, and Philipp Cimiano},
+  title     = {Towards Co-Constructed Explanations: A Multi-Agent Reasoning-Based Conversational System for Adaptive Explanations.},
+  booktitle = {Proceedings of the 13th International Conference on Human-Agent Interaction. 2025},
   year      = {2025},
-  note      = {To appear}
 }
 ```
 
